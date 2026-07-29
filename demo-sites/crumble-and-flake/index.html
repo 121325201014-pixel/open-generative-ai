@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Crumble &amp; Flake — Home Bakery, Made to Order</title>
+<meta name="description" content="Crumble &amp; Flake — small-batch brownies, cookies, celebration cakes, mini cakes, tea cakes, cupcakes &amp; baked cheesecakes. Made to order, egg &amp; eggless. Concept design demo.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><rect width=%22100%22 height=%22100%22 rx=%2222%22 fill=%22%232c1810%22/><text x=%2250%22 y=%2268%22 font-size=%2258%22 font-family=%22Georgia,serif%22 fill=%22%23f0c96b%22 text-anchor=%22middle%22>C</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,500&family=Manrope:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div class="demo-badge" aria-hidden="true"><span>Concept&nbsp;Demo</span></div>
+
+<div class="preloader" id="preloader">
+  <div class="preloader-mark">Crumble<span>&amp;</span>Flake</div>
+  <div class="preloader-line"><span></span></div>
+</div>
+
+<svg class="grain" aria-hidden="true">
+  <filter id="noise">
+    <feTurbulence type="fractalNoise" baseFrequency="0.8" numOctaves="2" stitchTiles="stitch"></feTurbulence>
+    <feColorMatrix type="saturate" values="0"></feColorMatrix>
+  </filter>
+  <rect width="100%" height="100%" filter="url(#noise)"></rect>
+</svg>
+
+<!-- Header -->
+<header class="site-header" id="siteHeader">
+  <div class="header-inner">
+    <a href="#home" class="brand-mark">
+      <span class="brand-glyph" aria-hidden="true">✳</span>
+      <span class="brand-text">Crumble<em>&amp;</em>Flake</span>
+    </a>
+
+    <nav class="main-nav" id="mainNav">
+      <a href="#menu" data-nav>Menu</a>
+      <a href="#about" data-nav>About</a>
+      <a href="#how" data-nav>How it works</a>
+      <a href="#gallery" data-nav>Gallery</a>
+      <a href="#faq" data-nav>FAQ</a>
+    </nav>
+
+    <div class="header-actions">
+      <a class="btn btn-line header-cta" href="https://wa.me/919676362424?text=Hi%20Crumble%20%26%20Flake!%20I'd%20like%20to%20place%20an%20order." target="_blank" rel="noopener">Order on WhatsApp</a>
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<div class="mobile-nav" id="mobileNav">
+  <nav>
+    <a href="#menu" data-nav>01. Menu</a>
+    <a href="#about" data-nav>02. About</a>
+    <a href="#how" data-nav>03. How it works</a>
+    <a href="#gallery" data-nav>04. Gallery</a>
+    <a href="#faq" data-nav>05. FAQ</a>
+    <a href="#order" data-nav>06. Order</a>
+  </nav>
+  <div class="mobile-nav-foot">
+    <a href="https://wa.me/919676362424" target="_blank" rel="noopener">+91 96763 62424 ↗</a>
+  </div>
+</div>
+
+<main id="home">
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-blob hero-blob-1" aria-hidden="true"></div>
+    <div class="hero-blob hero-blob-2" aria-hidden="true"></div>
+    <div class="hero-inner">
+      <p class="eyebrow reveal-up">Home Bakery &nbsp;·&nbsp; Baked to Order</p>
+      <h1 class="hero-title">
+        <span class="reveal-line"><span>Warm, buttery,</span></span>
+        <span class="reveal-line"><span>made just <em>for you.</em></span></span>
+      </h1>
+      <p class="hero-sub reveal-up">Brownies, cookies, celebration cakes and cheesecakes — small-batch baked
+        after you order, never off a shelf. Egg &amp; eggless. Pre-order, then pick up or get it delivered.</p>
+      <div class="hero-actions reveal-up">
+        <a href="#menu" class="btn btn-solid">View the Menu</a>
+        <a href="https://wa.me/919676362424?text=Hi%20Crumble%20%26%20Flake!%20I'd%20like%20to%20place%20an%20order." target="_blank" rel="noopener" class="btn btn-line">Order on WhatsApp</a>
+      </div>
+    </div>
+    <a href="#menu" class="scroll-cue" aria-label="Scroll to menu">
+      <span></span>
+    </a>
+  </section>
+
+  <!-- MARQUEE -->
+  <div class="marquee-wrap">
+    <div class="marquee-track">
+      <span>Brownies</span><span>·</span><span>Cookies</span><span>·</span><span>Celebration Cakes</span><span>·</span><span>Mini Cakes</span><span>·</span><span>Tea Cakes</span><span>·</span><span>Cupcakes</span><span>·</span><span>Baked Cheesecakes</span><span>·</span>
+      <span>Brownies</span><span>·</span><span>Cookies</span><span>·</span><span>Celebration Cakes</span><span>·</span><span>Mini Cakes</span><span>·</span><span>Tea Cakes</span><span>·</span><span>Cupcakes</span><span>·</span><span>Baked Cheesecakes</span><span>·</span>
+    </div>
+  </div>
+
+  <!-- ABOUT -->
+  <section class="about" id="about">
+    <div class="about-inner">
+      <div class="about-media reveal-up">
+        <div class="media-tile pattern-crumb"></div>
+        <div class="media-caption">Small batches, baked around your pre-order — nothing sits waiting on a shelf.</div>
+      </div>
+      <div class="about-copy">
+        <p class="eyebrow reveal-up">Our Story</p>
+        <h2 class="section-title reveal-up">From our kitchen<br>to your table.</h2>
+        <p class="reveal-up">Crumble &amp; Flake is a home bakery built around one idea: dessert should be made
+          for the person eating it, not for a display case. Every order is baked fresh after you place it —
+          which means real customisation, real flavour, and a menu that bends around eggless, celebrations,
+          and last-minute cravings alike.</p>
+        <ul class="about-points reveal-up">
+          <li><span class="point-ico">◆</span>Egg &amp; eggless on almost everything</li>
+          <li><span class="point-ico">◆</span>Cakes customised to your celebration, over WhatsApp</li>
+          <li><span class="point-ico">◆</span>Nothing pre-made — every order is baked after it's placed</li>
+        </ul>
+        <div class="about-stats reveal-up">
+          <div class="stat"><span class="stat-num" data-count="7">0</span><span class="stat-label">dessert menus</span></div>
+          <div class="stat"><span class="stat-num" data-count="57">0</span><span class="stat-label">flavours to pick from</span></div>
+          <div class="stat"><span class="stat-num" data-count="100" data-suffix="%">0</span><span class="stat-label">made to order</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- HOW IT WORKS -->
+  <section class="how" id="how">
+    <div class="how-inner">
+      <p class="eyebrow reveal-up center">How it Works</p>
+      <h2 class="section-title reveal-up center">Ordering is simple.</h2>
+      <div class="how-steps">
+        <div class="how-step reveal-up">
+          <span class="how-num">01</span>
+          <h3>Pick a treat</h3>
+          <p>Browse the menu below and choose your flavour — brownies to baked cheesecake.</p>
+        </div>
+        <div class="how-step reveal-up">
+          <span class="how-num">02</span>
+          <h3>Message us</h3>
+          <p>Confirm your order, egg / eggless, and any customisation over WhatsApp.</p>
+        </div>
+        <div class="how-step reveal-up">
+          <span class="how-num">03</span>
+          <h3>We bake it fresh</h3>
+          <p>Nothing is pre-made — your order goes into the oven after it's placed.</p>
+        </div>
+        <div class="how-step reveal-up">
+          <span class="how-num">04</span>
+          <h3>Pick up or delivery</h3>
+          <p>Lead time is 1–3 days depending on what you order. Delivery fee is additional.</p>
+        </div>
+      </div>
+      <div class="lead-times reveal-up">
+        <div class="lead-chip"><strong>1 day prior</strong><span>Brownies · Cookies · Mini Cakes · Tea Cakes · Cupcakes</span></div>
+        <div class="lead-chip"><strong>2 days prior</strong><span>Celebration Cakes</span></div>
+        <div class="lead-chip"><strong>2–3 days prior</strong><span>Baked Cheesecakes</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- MENU -->
+  <section class="menu" id="menu">
+    <div class="menu-inner">
+      <p class="eyebrow reveal-up center">The Menu</p>
+      <h2 class="section-title reveal-up center">Something for every craving.</h2>
+      <p class="menu-sub reveal-up center">All prices in ₹. Any customisation, fondant or toppers add to the base price.</p>
+
+      <div class="menu-tabs" id="menuTabs" role="tablist"></div>
+      <p class="menu-note" id="menuNote"></p>
+      <div class="menu-grid" id="menuGrid"></div>
+    </div>
+  </section>
+
+  <!-- CUSTOM CTA -->
+  <section class="custom-cta reveal-up">
+    <div class="custom-cta-inner">
+      <h2>Planning a celebration?</h2>
+      <p>Cakes can be customised in flavour, size and design for your occasion — minimum 1.5–2kg for a
+        fully customised look. Tell us what you're celebrating and we'll take it from there.</p>
+      <a href="https://wa.me/919676362424?text=Hi%20Crumble%20%26%20Flake!%20I'd%20like%20to%20customise%20a%20celebration%20cake." target="_blank" rel="noopener" class="btn btn-solid btn-inverse">Customise on WhatsApp</a>
+    </div>
+  </section>
+
+  <!-- GALLERY -->
+  <section class="gallery" id="gallery">
+    <div class="gallery-inner">
+      <p class="eyebrow reveal-up center">Gallery</p>
+      <h2 class="section-title reveal-up center">A peek into the kitchen.</h2>
+      <p class="gallery-sub reveal-up center">Placeholder textures shown here — swap for real bakes before this goes live.</p>
+      <div class="gallery-grid">
+        <div class="g-tile g-tall pattern-drip reveal-up"><span>Belgian Chocolate</span></div>
+        <div class="g-tile pattern-swirl reveal-up"><span>Frosted &amp; Finished</span></div>
+        <div class="g-tile pattern-choc reveal-up"><span>Brownie Batch</span></div>
+        <div class="g-tile g-tall pattern-cookie reveal-up"><span>Fresh Cookie Dough</span></div>
+        <div class="g-tile pattern-citrus reveal-up"><span>Lemon &amp; Orange</span></div>
+        <div class="g-tile pattern-sprinkle reveal-up"><span>Funfetti Batch</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TESTIMONIALS -->
+  <section class="testimonials" id="testimonials">
+    <div class="testimonials-inner">
+      <p class="eyebrow reveal-up center">Kind Words</p>
+      <h2 class="section-title reveal-up center">Demo quotes — swap for real reviews.</h2>
+      <div class="t-slider reveal-up">
+        <div class="t-track" id="tTrack">
+          <blockquote class="t-slide">
+            <p>"Ordered the Biscoff brownies for a get-together — gone before I could take a photo. Tastes homemade in the best way."</p>
+            <footer>— Placeholder review</footer>
+          </blockquote>
+          <blockquote class="t-slide">
+            <p>"They customised a celebration cake around a colour palette I sent over WhatsApp. Zero stress on my end."</p>
+            <footer>— Placeholder review</footer>
+          </blockquote>
+          <blockquote class="t-slide">
+            <p>"Eggless Oreo cookies for my niece's birthday — nobody could tell the difference. Ordering again."</p>
+            <footer>— Placeholder review</footer>
+          </blockquote>
+          <blockquote class="t-slide">
+            <p>"The baked New York cheesecake fed ten of us easily. Rich but not sickly sweet — exactly as promised."</p>
+            <footer>— Placeholder review</footer>
+          </blockquote>
+        </div>
+        <div class="t-dots" id="tDots"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="faq" id="faq">
+    <div class="faq-inner">
+      <p class="eyebrow reveal-up center">Good to Know</p>
+      <h2 class="section-title reveal-up center">Frequently asked.</h2>
+      <div class="faq-list" id="faqList">
+        <div class="faq-item reveal-up">
+          <button class="faq-q">Do you make eggless desserts?<span class="faq-plus">+</span></button>
+          <div class="faq-a"><p>Yes — cookies, celebration cakes, mini cakes, tea cakes, cupcakes and baked cheesecakes all come in egg or eggless. Brownies are made with egg only.</p></div>
+        </div>
+        <div class="faq-item reveal-up">
+          <button class="faq-q">How far in advance do I need to order?<span class="faq-plus">+</span></button>
+          <div class="faq-a"><p>Brownies, cookies, mini cakes, tea cakes and cupcakes need 1 day's notice. Celebration cakes need 2 days, and baked cheesecakes need 2–3 days. Everything is baked after you order.</p></div>
+        </div>
+        <div class="faq-item reveal-up">
+          <button class="faq-q">Is delivery included in the price?<span class="faq-plus">+</span></button>
+          <div class="faq-a"><p>No — the prices on the menu are for the item itself. Delivery is charged additionally based on location.</p></div>
+        </div>
+        <div class="faq-item reveal-up">
+          <button class="faq-q">Can I customise a celebration cake?<span class="faq-plus">+</span></button>
+          <div class="faq-a"><p>Yes. Listed prices are for a 1kg base cake — the look, size (from 1.5–2kg) and flavour can be customised over WhatsApp, with cost depending on the design.</p></div>
+        </div>
+        <div class="faq-item reveal-up">
+          <button class="faq-q">Do toppers or fondant cost extra?<span class="faq-plus">+</span></button>
+          <div class="faq-a"><p>Yes, any customisation, fondant work or toppers add to the base price shown on the menu.</p></div>
+        </div>
+        <div class="faq-item reveal-up">
+          <button class="faq-q">How do I place an order?<span class="faq-plus">+</span></button>
+          <div class="faq-a"><p>Message us directly on WhatsApp at +91 96763 62424 with what you'd like, quantity, egg/eggless preference and your pre-order date.</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ORDER -->
+  <section class="order" id="order">
+    <div class="order-inner">
+      <p class="eyebrow reveal-up center">Ready When You Are</p>
+      <h2 class="section-title reveal-up center">Let's get baking.</h2>
+      <p class="order-sub reveal-up center">Send us a message with your flavour, quantity and pre-order date —
+        we'll confirm the rest over WhatsApp.</p>
+      <a href="https://wa.me/919676362424?text=Hi%20Crumble%20%26%20Flake!%20I'd%20like%20to%20place%20an%20order." target="_blank" rel="noopener" class="btn btn-solid btn-lg reveal-up">Order on WhatsApp — +91 96763 62424</a>
+
+      <form class="newsletter reveal-up" id="newsletterForm">
+        <label for="newsletterEmail">Get the seasonal flavour drop in your inbox <span>(demo form — not connected)</span></label>
+        <div class="newsletter-row">
+          <input type="email" id="newsletterEmail" placeholder="you@email.com" required>
+          <button type="submit" class="btn btn-solid">Notify Me</button>
+        </div>
+        <p class="newsletter-success" id="newsletterSuccess">You're on the list — thank you!</p>
+      </form>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div class="footer-brand">
+      <span class="brand-text">Crumble<em>&amp;</em>Flake</span>
+      <p>Home bakery · Made to order · Egg &amp; eggless</p>
+    </div>
+    <nav class="footer-nav">
+      <a href="#menu">Menu</a>
+      <a href="#about">About</a>
+      <a href="#how">How it works</a>
+      <a href="#gallery">Gallery</a>
+      <a href="#faq">FAQ</a>
+    </nav>
+    <div class="footer-contact">
+      <a href="https://wa.me/919676362424" target="_blank" rel="noopener">WhatsApp: +91 96763 62424</a>
+      <div class="footer-social">
+        <a href="#" aria-label="Instagram">Instagram</a>
+        <a href="#" aria-label="Facebook">Facebook</a>
+      </div>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span>© <span id="year"></span> Crumble &amp; Flake. Concept demo site.</span>
+    <span>All bakes made to order. Pre-order required.</span>
+  </div>
+</footer>
+
+<button class="back-top" id="backTop" aria-label="Back to top">↑</button>
+
+<script src="js/main.js"></script>
+</body>
+</html>
