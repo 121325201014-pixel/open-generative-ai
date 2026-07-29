@@ -36,3 +36,6 @@ out/
 .env
 .env.*
 !.env.example
+
+# Netlify CLI local site link (created by deploy.sh on first run)
+.netlify/
