@@ -1,0 +1,18 @@
+# Netlify deploy config for the Crumble & Flake concept site.
+# Points Netlify at the demo-sites/crumble-and-flake folder — it's a static
+# HTML/CSS/JS site with no build step, so there's nothing to compile.
+
+[build]
+  base = "demo-sites/crumble-and-flake"
+  publish = "."
+  command = ""
+
+[build.environment]
+  NODE_VERSION = "20"
+
+# Fallback so deep links (e.g. /#menu bookmarks, or a future multi-page
+# version) still resolve to the site instead of a Netlify 404.
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200

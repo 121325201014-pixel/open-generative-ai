@@ -28,6 +28,42 @@ python3 -m http.server 8080
 # visit http://localhost:8080
 ```
 
+## Deploy to Netlify
+
+[![Deploy to Netlify](https://www.netlify.com/img/deploy/button.svg)](https://app.netlify.com/start/deploy?repository=https://github.com/121325201014-pixel/open-generative-ai)
+
+A `netlify.toml` at the repo root already scopes the build to this folder — Netlify
+picks it up automatically, there's nothing to configure by hand:
+
+```toml
+[build]
+  base = "demo-sites/crumble-and-flake"
+  publish = "."
+  command = ""
+```
+
+**Option A — the button above.** Click it, sign in / connect GitHub, pick this repo,
+and Netlify deploys the site as-is (no build step to run).
+
+**Option B — Netlify's web UI.**
+1. [app.netlify.com](https://app.netlify.com) → **Add new site → Import an existing project**
+2. Pick this repo (`121325201014-pixel/open-generative-ai`)
+3. It reads `netlify.toml` automatically — base directory, publish directory and an
+   empty build command are already filled in. Just click **Deploy**.
+
+**Option C — Netlify CLI**, if you'd rather deploy straight from your machine without
+connecting the repo to Netlify at all:
+
+```bash
+npm install -g netlify-cli
+cd demo-sites/crumble-and-flake
+netlify deploy --prod --dir .
+```
+
+Either path gives you a live `*.netlify.app` URL immediately; attach a custom domain
+afterwards from the Netlify dashboard (Site settings → Domain management) whenever
+you're ready.
+
 ## Content basis
 
 The entire menu — every category, flavour and price — was extracted directly from the
